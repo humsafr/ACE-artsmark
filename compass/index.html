@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Prototype of Artsmark's developmental self-audit." />
+  <title>Artsmark · Self-audit prototype</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar"><div class="topbar-inner">
+    <div><div class="top-label">ARTSMARK <span>· SELF-AUDIT PROTOTYPE</span></div><div class="top-title">Reflect on your provision</div></div>
+  </div></header>
+  <main id="main" class="shell">
+    <section id="welcome" class="view active">
+      <div class="intro-grid"><div>
+        <p class="eyebrow">Artsmark self-audit</p>
+        <h1>Take stock of arts and culture in your setting</h1>
+        <p class="lead">Reflect on your current practice against the Artsmark framework, notice strengths and identify areas you may want to develop.</p>
+        <div class="intro-note"><strong>A starting point for reflection, not an assessment.</strong><p>Your answers are for your own development. This self-audit does not predict an Artsmark award level. An Artsmark Award involves a separate application and external assessment.</p></div>
+        <button id="start" class="button primary">Start the self-audit</button>
+        <button id="resume" class="button outline" hidden>Continue previous answers</button>
+      </div><aside class="aside-summary"><h2>Before you begin</h2>
+        <p class="small-text">There are 10 questions across four Artsmark areas. Choose the description closest to your current practice for each question. You can review or change your answers later.</p>
+        <p class="small-text"><strong>What to have to hand</strong><br/>[Preparation guidance to be added by the team.]</p>
+        <div class="divider"></div><h3>What you’ll get</h3>
+        <p class="small-text">A visual profile of your responses, tailored questions to support reflection, and options for what to do next.</p>
+        <p class="privacy">Prototype only · Answers stay in this browser session; nothing is sent to Artsmark.</p>
+      </aside></div>
+    </section>
+
+    <section id="questions-view" class="view" aria-label="Self-audit questions">
+      <div class="step-header"><div><p id="step-counter" class="eyebrow"></p><h1 id="step-title"></h1><p id="step-criteria" class="subline"></p></div><div class="progress-caption" id="progress-caption"></div></div>
+      <div class="progress-track"><div id="progress-fill"></div></div>
+      <div class="question-layout"><aside class="side-nav"><h2>Your reflection</h2><ol id="area-nav"></ol><p>Choose the description closest to your current practice. You can review your answers later.</p></aside>
+        <form id="question-form" novalidate><p id="step-intro" class="note-inline"></p><div id="question-list"></div>
+          <div class="nav-actions"><button id="back-question" class="button outline" type="button">Back</button><button type="submit" class="button primary" id="next-question">Continue</button></div>
+        </form></div>
+    </section>
+
+    <section id="results-view" class="view">
+      <div class="results-intro"><div><p class="eyebrow">Your self-audit</p><h1>Reflecting on your practice</h1><p class="lead">This is a picture of your responses, not an Artsmark award prediction. Use it to notice what is in place and decide what would be useful to explore.</p></div><button id="review-button" class="button outline">Review answers</button></div>
+      <div class="meaning-divider"><span>1 · Understand your responses</span></div>
+      <div class="profile-grid"><section class="panel profile-panel"><h2>Your provision profile</h2><p>The four bands show the team’s draft developmental response stages, from <strong>Identifying</strong> to <strong>Sustaining / Extending</strong>. Each point represents one question. The outer band is not necessarily the right goal for every setting.</p>
+        <div class="chart-wrap"><svg id="profile-chart" viewBox="0 0 760 690" role="img" aria-label="Ten-question radial profile of self-audit responses"></svg></div>
+        <div id="chart-key" class="chart-key"></div>
+      </section><aside class="panel reflection-panel"><h2>Questions to reflect on</h2><ul id="coaching-list"></ul></aside></div>
+      <section class="responses"><div class="responses-head"><h2>Your responses and reflection prompts</h2><p>These are based on the descriptions you selected. They’re prompts, not instructions or priorities.</p></div><div id="response-cards" class="response-cards"></div></section>
+      <div class="meaning-divider action-separator"><span>2 · Choose what to do next</span></div>
+      <section class="next-section"><h2>What could help next?</h2><p>Take what is useful from your reflection. You may want to talk through a starting point, access practical support or explore external recognition.</p><div class="next-grid">
+        <article class="next-card"><span class="next-kicker">Personal support</span><h3>Book a one-to-one</h3><p>You’ll have 30 minutes to chat with one of our friendly Cultural Education Specialists. Our one-to-ones are designed to leave you feeling inspired and ready to take the next steps.</p><button class="button primary" type="button" data-placeholder="Booking a one-to-one">Book a one-to-one</button></article>
+        <article class="next-card"><span class="next-kicker">Strengthen</span><h3>Explore support and resources</h3><p>Resources in development. Explore opportunities and support linked to the Artsmark framework criteria.</p><button class="button outline" type="button" data-placeholder="Strengthen resources">Explore Strengthen</button></article>
+        <article class="next-card"><span class="next-kicker">Optional recognition</span><h3>Apply for the Artsmark Award</h3><p>Apply for external assessment and recognition of your school’s current arts and cultural provision. Apply to join the next cohort of schools.</p><button class="button outline" type="button" data-placeholder="Artsmark Award application">Find out about applying</button></article>
+      </div><p class="prototype-caveat">These actions are placeholders pending the team’s live links and service offer.</p></section>
+    </section>
+
+    <section id="review-view" class="view"><div class="review-header"><div><p class="eyebrow">Review answers</p><h1>Your self-audit responses</h1><p>Return to any area to fill in or change an answer.</p></div><button id="return-to-results" class="button primary">Back to results</button></div><div id="review-list"></div></section>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
